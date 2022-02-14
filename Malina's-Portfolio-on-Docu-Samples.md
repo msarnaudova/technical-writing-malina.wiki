@@ -1,7 +1,7 @@
 # Table of Contents
-1. 
+1. [Title of my document](https://github.com/msarnaudova/technical-writing-malina/wiki/Malina%27s-Portfolio-on-Docu-Samples/_edit#title-of-my-document)
 
-
+2. [Sub-title of my document](https://github.com/msarnaudova/technical-writing-malina/wiki/Malina%27s-Portfolio-on-Docu-Samples/_edit#sub-title)
 
 # Title of my document
 ## Sub-title
